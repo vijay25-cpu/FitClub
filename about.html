@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | FitClub Luxury</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --accent: #ff0022;
+      --dark: #0a0a0a;
+      --glass: rgba(255, 255, 255, 0.05);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fff;
+      color: var(--dark);
+      overflow-x: hidden;
+    }
+
+    /* --- Sophisticated Navigation --- */
+    nav {
+      position: absolute;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 30px 8%;
+      z-index: 100;
+    }
+
+    .logo {
+      font-family: 'Oswald', sans-serif;
+      font-size: 1.8rem;
+      letter-spacing: 3px;
+      color: #fff;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 40px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      opacity: 0.8;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover { opacity: 1; color: var(--accent); }
+
+    /* --- Immersive Hero Section --- */
+    .hero {
+      height: 80vh;
+      background: linear-gradient(to bottom, rgba(0,0,0,0.4), var(--dark)),
+                  url('https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=1600&q=80');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+      padding: 0 20px;
+    }
+
+    .hero h1 {
+      font-family: 'Oswald', sans-serif;
+      font-size: clamp(3rem, 8vw, 6rem);
+      text-transform: uppercase;
+      line-height: 1;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* --- Split Info Section --- */
+    .content-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 600px;
+      align-items: center;
+      background: var(--dark);
+      color: #fff;
+    }
+
+    .text-box {
+      padding: 15% 12%;
+    }
+
+    .text-box h2 {
+      font-family: 'Oswald', sans-serif;
+      font-size: 2.5rem;
+      margin-bottom: 25px;
+      text-transform: uppercase;
+    }
+
+    .text-box p {
+      line-height: 1.8;
+      font-size: 1.1rem;
+      color: #aaa;
+      margin-bottom: 30px;
+    }
+
+    .image-box {
+      height: 100%;
+      background: url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1000&q=80');
+      background-size: cover;
+      background-position: center;
+    }
+
+    /* --- Stats / Why Choose Us --- */
+    .stats-container {
+      padding: 100px 8%;
+      background: #fdfdfd;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 50px;
+    }
+
+    .stat-card {
+      text-align: center;
+    }
+
+    .stat-card h3 {
+      font-family: 'Oswald', sans-serif;
+      font-size: 3rem;
+      color: var(--dark);
+      margin-bottom: 10px;
+    }
+
+    .stat-card p {
+      font-weight: 600;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    /* --- Call to Action --- */
+    .cta {
+      padding: 100px 5%;
+      text-align: center;
+      background: #fff;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 20px 50px;
+      background: var(--dark);
+      color: #fff;
+      text-decoration: none;
+      font-family: 'Oswald', sans-serif;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      transition: 0.3s ease;
+      position: relative;
+    }
+
+    .btn:hover {
+      background: var(--accent);
+      transform: translateY(-5px);
+    }
+
+    /* --- Elegant Footer --- */
+    footer {
+      background: var(--dark);
+      padding: 80px 8% 40px;
+      color: #fff;
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      padding-bottom: 50px;
+      margin-bottom: 30px;
+    }
+
+    .footer-links a {
+      color: #777;
+      text-decoration: none;
+      margin-left: 30px;
+      font-size: 0.9rem;
+      transition: 0.3s;
+    }
+
+    .footer-links a:hover { color: #fff; }
+
+    @media (max-width: 900px) {
+      .content-grid { grid-template-columns: 1fr; }
+      .image-box { height: 400px; order: -1; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">Fit<b>Club</b></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="plan.html">Membership</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero">
+    <p>Est. 2015</p>
+    <h1>Build Your Legacy</h1>
+  </header>
+
+  <section class="content-grid">
+    <div class="text-box">
+      <h2>The Movement</h2>
+      <p>FitClub isn't just a place to train; it's a sanctuary for those who demand more from themselves. We provide an environment where limits are redefined and strength is forged through community and state-of-the-art science.</p>
+      <p>Our mission is to empower every individual with the coaching and culture required to achieve peak physical and mental performance.</p>
+    </div>
+    <div class="image-box"></div>
+  </section>
+
+  <section class="stats-container">
+    <div class="stat-card">
+      <h3>50+</h3>
+      <p>Expert Coaches</p>
+    </div>
+    <div class="stat-card">
+      <h3>12k</h3>
+      <p>Members Strong</p>
+    </div>
+    <div class="stat-card">
+      <h3>24/7</h3>
+      <p>Access Provided</p>
+    </div>
+    <div class="stat-card">
+      <h3>100%</h3>
+      <p>Results Driven</p>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2 style="font-family: 'Oswald'; font-size: 2.5rem; margin-bottom: 30px; text-transform: uppercase;">Ready to transform?</h2>
+    <a href="plan.html" class="btn">Start Your Journey</a>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <div class="logo" style="color: var(--accent);">Fit<b>Club</b></div>
+      <div class="footer-links">
+        <a href="#">Instagram</a>
+        <a href="#">YouTube</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+    </div>
+    <p style="color: #444; text-align: center; font-size: 0.8rem;">&copy; 2026 FITCLUB GLOBAL. ALL RIGHTS RESERVED.</p>
+  </footer>
+
+</body>
+</html>

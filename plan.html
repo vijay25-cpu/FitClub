@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Secure Checkout | FitClub Luxury</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --accent: #ff0022;
+      --dark: #0a0a0a;
+      --gray-panel: #151515;
+      --input-bg: #1f1f1f;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--dark);
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* --- Navigation --- */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 8%;
+      background: var(--dark);
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+
+    .logo {
+      font-family: 'Oswald', sans-serif;
+      font-size: 1.6rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #fff;
+    }
+
+    .logo b { color: var(--accent); }
+
+    .nav-links { display: flex; gap: 30px; list-style: none; }
+
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      opacity: 0.7;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover { opacity: 1; color: var(--accent); }
+
+    /* --- Payment Layout --- */
+    .checkout-container {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 60px 20px;
+    }
+
+    .payment-card {
+      background: var(--gray-panel);
+      width: 100%;
+      max-width: 550px;
+      padding: 50px;
+      border-radius: 4px;
+      border: 1px solid rgba(255,255,255,0.1);
+      box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+    }
+
+    .payment-card h1 {
+      font-family: 'Oswald', sans-serif;
+      font-size: 2.2rem;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .security-badge {
+      display: block;
+      text-align: center;
+      font-size: 0.75rem;
+      color: #666;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 40px;
+    }
+
+    .security-badge span { color: #00ff88; } /* Green for "Secure" */
+
+    /* --- Form Styling --- */
+    .payment-form {
+      display: grid;
+      gap: 20px;
+    }
+
+    .label-text {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #888;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .payment-form select,
+    .payment-form input {
+      width: 100%;
+      padding: 15px;
+      background: var(--input-bg);
+      border: 1px solid #333;
+      color: #fff;
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+
+    .payment-form select:focus,
+    .payment-form input:focus {
+      outline: none;
+      border-color: var(--accent);
+      background: #252525;
+    }
+
+    .input-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .pay-btn {
+      margin-top: 10px;
+      padding: 20px;
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      font-family: 'Oswald', sans-serif;
+      font-size: 1.1rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .pay-btn:hover {
+      background: #fff;
+      color: var(--dark);
+    }
+
+    /* --- Footer --- */
+    footer {
+      padding: 40px;
+      text-align: center;
+      background: #000;
+      color: #444;
+      font-size: 0.8rem;
+    }
+
+    @media (max-width: 600px) {
+      .payment-card { padding: 30px 20px; }
+      .input-row { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">Fit<b>Club</b></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="plan.html">Membership</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="checkout-container">
+    <div class="payment-card">
+      <h1>Complete Membership</h1>
+      <span class="security-badge">🔒 <span>Secure</span> 256-bit Encrypted Connection</span>
+      
+      <form class="payment-form">
+        <div>
+          <span class="label-text">Selected Tier</span>
+          <select required>
+            <option value="">Select a Plan</option>
+            <option value="basic">Basic Tier – ₹999/mo</option>
+            <option value="standard">Standard Tier – ₹1499/mo</option>
+            <option value="premium">Premium Elite – ₹1999/mo</option>
+          </select>
+        </div>
+
+        <div>
+          <span class="label-text">Cardholder Name</span>
+          <input type="text" placeholder="e.g. ARYAN B" required />
+        </div>
+
+        <div>
+          <span class="label-text">Card Number</span>
+          <input type="text" placeholder="0000 0000 0000 0000" maxlength="16" required />
+        </div>
+
+        <div class="input-row">
+          <div>
+            <span class="label-text">Expiry Date</span>
+            <input type="text" placeholder="MM / YY" required />
+          </div>
+          <div>
+            <span class="label-text">CVV Code</span>
+            <input type="password" placeholder="*" maxlength="3" required />
+          </div>
+        </div>
+
+        <button type="submit" class="pay-btn">Confirm & Activate Plan</button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 FITCLUB GLOBAL. ALL TRANSACTIONS ARE SECURE AND ENCRYPTED.</p>
+  </footer>
+
+</body>
+</html>
